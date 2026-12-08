@@ -11,7 +11,29 @@ Pass the value for number of iterations and print the numbers.
 End the program.
 
 # PROGRAM:
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
+int main() {
+    int n, i;
+
+    srand(time(0));
+
+    printf("Enter the number of random numbers to generate: ");
+    scanf("%d", &n);
+
+    printf("\nGenerated pseudo-random numbers:\n");
+    for (i = 0; i < n; i++) {
+        printf("%d\n", rand());
+    }
+
+    return 0;
+}
+```
 # OUTPUT:
+<img width="454" height="208" alt="image" src="https://github.com/user-attachments/assets/5cbcbae8-d83a-4b15-94cd-5b73a88ffe94" />
 
 # RESULT:
+Thus we got the random number.
